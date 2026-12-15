@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T08:11:00.292Z",
-    "lastUpdatedIST": "Monday, 14 Dec 2026, 01:41 pm IST",
-    "istDateStr": "2026-12-14",
-    "targetMidnightIST": "2026-12-14T18:30:00.000Z",
+    "lastUpdated": "2026-12-15T14:19:43.200Z",
+    "lastUpdatedIST": "Tuesday, 15 Dec 2026, 07:49 pm IST",
+    "istDateStr": "2026-12-15",
+    "targetMidnightIST": "2026-12-15T18:30:00.000Z",
     "title": "Daily Brief",
     "tagline": "Your 10-minute morning lens on the world, sports, tech, mind, and spirit."
   },
@@ -11,146 +11,146 @@
     "regions": {
       "india": [
         {
-          "title": "Microsoft Azure disruption LIVE: Microsoft restores services after storage outage grounds over 12% of IndiGo flights",
-          "summary": "“Consequently, our systems are up and running, and our services are progressively stabilizing,\" says IndiGo",
+          "title": "Kashi Tamil Sangamam: A bridge from Kashi to Kanniyakumari",
+          "summary": "The fifth edition of the Kashi Tamil Sangamam in PM Modi’s constituency of Varanasi has brought 1,400 Tamil Nadu residents from various walks of life, on Central government sponsorship, to one of Uttar Pradesh’s three key religious destinations.",
           "source": "The Hindu",
-          "time": "18m ago",
-          "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/e59jmw/article71812934.ece/alternates/LANDSCAPE_1200/PTI12_14_2026_000044B.jpg",
+          "time": "3m ago",
+          "url": "https://www.thehindu.com/news/national/uttar-pradesh/kashi-tamil-sangam-a-bridge-from-kashi-to-kanniyakumari/article71796224.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/qu8pn0/article71796232.ece/alternates/LANDSCAPE_1200/KASHI%20TAMIL%20SANGAMAM%205.0%20SPOTLIGHT%20NEWS%20IN%20FRAMES%2019.JPG",
           "category": "india"
         },
         {
-          "title": "Fresh turn in Kochi ragging case as female students come out against victim, defend accused",
-          "summary": "Around 20 students of Amrita School of Medicine turn up at Cheranalloor police station alleging that the complainant, a second-year MBBS student, in the ragging case had captured photos and videos of...",
+          "title": "TTD earmarks 92% of darshan time for ordinary pilgrims during 10-day Vaikunta Dwara Darshan",
+          "summary": "It aims to facilitate darshan for approximately 8.34 lakh devotees this year, against 7.83 lakh the previous year, through improved time management and scientifically assessed temple capacity",
           "source": "The Hindu",
-          "time": "19m ago",
-          "url": "https://www.thehindu.com/news/national/kerala/fresh-turn-in-kochi-ragging-case-as-female-students-come-out-against-victim-defend-accused/article71813066.ece",
-          "imageUrl": "https://th-i.thgim.com/public/news/national/kerala/b04rvj/article71813220.ece/alternates/LANDSCAPE_1200/student%20-%20getty%20images.jpg",
+          "time": "3m ago",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-earmarks-92-of-darshan-time-for-ordinary-pilgrims-during-10-day-vaikunta-dwara-darshan/article71818364.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/a0393/article71818805.ece/alternates/LANDSCAPE_1200/IMG_TTD-raises-the-_G53G_2_1_44GTQBVJ.jpg",
           "category": "india"
         },
         {
-          "title": "Supreme Court declines urgent hearing of Abhishek Banerjee’s plea against downgrade of security cover",
-          "summary": "The Supreme Court says it will consider listing the TMC MP’s petition on a day after December 15; Banerjee alleges that his Z-plus security was downgraded without authority",
+          "title": "Delhi court discharges Karti Chidambaram in money laundering case",
+          "summary": "Special Judge says the material presented by ED is insufficient to frame charges against the Congress leader",
           "source": "The Hindu",
-          "time": "27m ago",
-          "url": "https://www.thehindu.com/news/national/west-bengal/sc-questions-abhishek-banerjee-for-bypassing-calcutta-hc-over-downgrade-of-security-cover/article71813082.ece",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/tdy7tv/article71813095.ece/alternates/LANDSCAPE_1200/20261212789L_rF6YW1x.jpg",
+          "time": "3m ago",
+          "url": "https://www.thehindu.com/news/national/delhi-court-discharges-karti-chidambaram-in-money-laundering-case/article71816926.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/y0fda/article71817029.ece/alternates/LANDSCAPE_1200/PTI12_15_2026_000134B.jpg",
           "category": "india"
         }
       ],
       "usa": [
         {
-          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
           "source": "BBC News US",
-          "time": "20h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
           "category": "usa"
         },
         {
-          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-          "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
           "source": "BBC News US",
-          "time": "7h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg",
+          "time": "5h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg",
           "category": "usa"
         },
         {
-          "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
-          "summary": "Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims.",
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
           "source": "BBC News US",
-          "time": "1d ago",
-          "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f28/live/330d12c0-f699-11f1-b569-e3341985c705.jpg",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a22/live/00b1db90-f80f-11f1-b1fc-3d2ba3261f7b.jpg",
           "category": "usa"
         }
       ],
       "uk": [
         {
-          "title": "Woman raped by strangers after husband drugged her, tells BBC it could happen to anyone",
-          "summary": "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\".",
+          "title": "Social care failings in England enough to make blood boil, says government review",
+          "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
           "source": "BBC News UK",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a61f/live/f17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg",
+          "time": "4h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg",
           "category": "uk"
         },
         {
-          "title": "Watch Joanne Young in BBC interview: 'I could have died'",
-          "summary": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
+          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
           "source": "BBC News UK",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/157a/live/4beffa20-f787-11f1-8195-9b194497d3ab.jpg",
+          "time": "21m ago",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
           "category": "uk"
         },
         {
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+          "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
           "source": "BBC News UK",
-          "time": "6h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
           "category": "uk"
         }
       ],
       "europe": [
         {
-          "title": "Organ donation: Why Germany excludes potential donors",
-          "summary": "In Germany, organ donation is only possible if the patient is confirmed to have died a brain death.  In cases of circulatory death, donation is prohibited.",
+          "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+          "summary": "Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.",
           "source": "DW Europe",
-          "time": "2h ago",
-          "url": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-eu-2092-rdf",
-          "imageUrl": "https://static.dw.com/image/80201321_6.jpg",
+          "time": "20m ago",
+          "url": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/80215932_6.jpg",
           "category": "europe"
         },
         {
-          "title": "Eastern Europe can teach Germany to adapt in times of crisis",
-          "summary": "Germany's once-powerful economy has lost some of its competitive edge.  The country should look to Poland, Bulgaria and Romania for inspiration on how to adapt and build resilience, the economist Stefan Kolev says.",
+          "title": "Will tougher EU trade rules change Southeast Asia?",
+          "summary": "Brussels is strengthening the link between preferential trade access and human rights, but questions remain over its willingness to penalize governments that violate international standards.",
           "source": "DW Europe",
-          "time": "1d ago",
-          "url": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-eu-2092-rdf",
-          "imageUrl": "https://static.dw.com/image/80205443_6.jpg",
+          "time": "27m ago",
+          "url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/63553646_6.jpg",
           "category": "europe"
         },
         {
-          "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
-          "summary": "Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.",
+          "title": "India-EU trade deal: The real test begins for Indian firms",
+          "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?",
           "source": "DW Europe",
-          "time": "1d ago",
-          "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-eu-2092-rdf",
-          "imageUrl": "https://static.dw.com/image/80063802_6.jpg",
+          "time": "57m ago",
+          "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/75671486_6.jpg",
           "category": "europe"
         }
       ],
       "middleEast": [
         {
-          "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
-          "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+          "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+          "summary": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
           "source": "Al Jazeera",
-          "time": "25m ago",
-          "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2022-04-16T161639Z_1148701397_RC2DOT9HUSPX_RTRMADP_3_INDIA-PROTESTS-1797228750.jpg?resize=1920%2C1440",
+          "time": "20m ago",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797343097.jpg?resize=1920%2C1080&quality=80",
           "category": "middleEast"
         },
         {
-          "title": "Mussolini, Lazio & the legacy of fascism",
-          "summary": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
+          "title": "G20 summit live: Trump–Xi talks among Day 2 highlights",
+          "summary": "Trump and Xi will meet for ⁠⁠trade talks and a private dinner on Tuesday, their fourth meeting this year.",
           "source": "Al Jazeera",
-          "time": "37m ago",
-          "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Game_Theory_S02_EP06_Thumbnail_16x9_V01_00-1797233176.png?resize=1920%2C1080&quality=80",
+          "time": "21m ago",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-15T024138Z_35069828_RC228PA9G5S2_RTRMADP_3_G20-SUMMIT-1797303615_d67168-1797303660.jpg?resize=1200%2C630&quality=80",
           "category": "middleEast"
         },
         {
-          "title": "Is the Trump administration abandoning Lebanon?",
-          "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+          "title": "Hezbollah protesters stage sit-in at Beirut courthouse",
+          "summary": "Military presence tightens as demonstrators demand release of detainees linked to explosives case.",
           "source": "Al Jazeera",
-          "time": "38m ago",
-          "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/07/reuters_6a47e843-1783097411.jpg?resize=1920%2C1440",
+          "time": "23m ago",
+          "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2130d2-1797337298.jpg?resize=1920%2C1440",
           "category": "middleEast"
         }
       ],
@@ -167,88 +167,88 @@
       ],
       "chinaAsiaPacific": [
         {
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
           "source": "BBC News Asia",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+          "time": "5h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg",
           "category": "asia"
         },
         {
-          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-          "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+          "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+          "summary": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
           "source": "BBC News Asia",
-          "time": "13h ago",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b255/live/2ffc3a50-f78b-11f1-a177-cdd300155b36.jpg",
+          "time": "8h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f480/live/84dd0c60-f84f-11f1-ae46-4134ff9a5fd1.jpg",
           "category": "asia"
         },
         {
-          "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-          "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+          "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+          "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
           "source": "BBC News Asia",
-          "time": "6h ago",
-          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg",
+          "time": "15h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b0/live/3645bc60-e89f-11f1-88cb-d14f0511e6fd.png",
           "category": "asia"
         }
       ],
       "africa": [
         {
-          "title": "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
-          "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-          "source": "BBC News Africa",
-          "time": "1h ago",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
-          "category": "africa"
-        },
-        {
-          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-          "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-          "source": "BBC News Africa",
-          "time": "7h ago",
-          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-          "category": "africa"
-        },
-        {
-          "title": "Somalia's national airline takes off again after 35 years on the ground",
-          "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+          "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
           "source": "BBC News Africa",
           "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5cc/live/7b4faba0-f771-11f1-808f-110ab1dd92db.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41ad/live/74e2bfd0-f877-11f1-8602-43a0ec90194e.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+          "summary": "It is unclear where they were heading, but Zambia lies on a major migration route to southern Africa.",
+          "source": "BBC News Africa",
+          "time": "2h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0041/live/d5e0f7d0-f862-11f1-9530-a1ac7bb3bb16.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "South Africa's poet laureate Wally Serote dies aged 82",
+          "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+          "source": "BBC News Africa",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593e/live/cc22a280-f875-11f1-8602-43a0ec90194e.jpg",
           "category": "africa"
         }
       ],
       "latinAmerica": [
         {
-          "title": "Cubans' mental health at breaking point as US blockade bites",
-          "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
           "source": "BBC Latin America",
-          "time": "3d ago",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
+          "time": "2h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
           "category": "latinAmerica"
         },
         {
-          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
           "source": "BBC Latin America",
-          "time": "4d ago",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
+          "time": "10h ago",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
           "category": "latinAmerica"
         },
         {
-          "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-          "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+          "title": "At least 13 killed in armed attack in Colombia, president says",
+          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
           "source": "BBC Latin America",
-          "time": "3d ago",
-          "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
+          "time": "20h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
           "category": "latinAmerica"
         }
       ]
@@ -293,89 +293,89 @@
     "categories": {
       "cricket": [
         {
-          "title": "'Fielding is a huge question mark' - Litton Das rues dropped catches",
-          "summary": "Having dropped at least 16 catches, Bangladesh didn't win a single game on their trip to South Africa",
+          "title": "Shukri Conrad pleased Marco Jansen chose country over club",
+          "summary": "The IPL auction takes place on the eve of the first Test between South Africa and England, and several players have skin in the game",
           "source": "ESPNcricinfo",
-          "time": "1h ago",
-          "url": "https://www.cricinfo.com/ci/content/story/1566947.html?ex_cid=OTC-RSS",
-          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/425900/425971.jpg",
+          "time": "10m ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1567116.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/424600/424664.jpg",
           "category": "Cricket"
         },
         {
-          "title": "Maxwell narrows focus on drought-breaking BBL crown",
-          "summary": "The allrounder has no regrets at not being able to play one final game for Australia",
+          "title": "Balderson takes over from Anderson as Lancashire's Championship captain",
+          "summary": "Livingstone returns to T20 Blast role as club looks to rebuild after grim 2026 season",
           "source": "ESPNcricinfo",
-          "time": "1h ago",
-          "url": "https://www.cricinfo.com/ci/content/story/1566948.html?ex_cid=OTC-RSS",
-          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/394500/394597.jpg",
+          "time": "13m ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1567115.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/417000/417066.jpg",
           "category": "Cricket"
         },
         {
-          "title": "Is Lyon Australia's No. 4 Test spinner now? 'Exaggeration,' says McDonald",
-          "summary": "\"We've got a decision to make\" - Australia coach Andrew McDonald on having to choose between Mitchell Swepson and Matthew Kuhnemann in Adelaide",
+          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
+          "summary": "The return of Rodrigues, clubbed with the form of Shafali and Rawal, means one of the three may bat out of position for India",
           "source": "ESPNcricinfo",
-          "time": "3h ago",
-          "url": "https://www.cricinfo.com/ci/content/story/1566930.html?ex_cid=OTC-RSS",
-          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/421300/421375.jpg",
+          "time": "26m ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1567093.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/408800/408846.jpg",
           "category": "Cricket"
         }
       ],
       "football": [
         {
-          "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-          "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+          "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
+          "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
           "source": "BBC Sport",
-          "time": "8h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33a7/live/bdb57300-f747-11f1-b2c3-0597e7915f29.jpg",
+          "time": "15h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef28/live/d898e6b0-f874-11f1-b1cd-f33974b307a7.jpg",
           "category": "Football"
         },
         {
-          "title": "Kane wins BBC Sports Personality of the Year 2026",
-          "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+          "title": "Who has made Troy's Premier League team of the week?",
+          "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
           "source": "BBC Sport",
-          "time": "12h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+          "time": "15h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b249/live/5fdd4f60-f7fa-11f1-8195-9b194497d3ab.png",
           "category": "Football"
         },
         {
-          "title": "'Brain team & the professor' - how Hull City are defying the odds",
-          "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
+          "title": "European football agrees deal to protect player welfare",
+          "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
           "source": "BBC Sport",
-          "time": "1h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ab6/live/388b3a10-f649-11f1-998e-cbcd9eefb829.png",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c66/live/a70798e0-f86e-11f1-9530-a1ac7bb3bb16.jpg",
           "category": "Football"
         }
       ],
       "tennis": [],
       "general": [
         {
-          "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
-          "summary": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
+          "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+          "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
           "source": "BBC Sport",
-          "time": "58m ago",
-          "url": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b9f/live/f7013360-f788-11f1-8d5a-a56af8f29de8.jpg",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg",
           "category": "Sports"
         },
         {
-          "title": "Battles England must win to have any chance of beating SA",
-          "summary": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
+          "title": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
+          "summary": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
           "source": "BBC Sport",
-          "time": "38m ago",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb9a/live/7358fa80-f561-11f1-a11e-7d1d67700488.jpg",
+          "time": "2h ago",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abc2/live/c185a370-f87c-11f1-9aef-8f395e25563d.jpg",
           "category": "Sports"
         },
         {
-          "title": "Aston Martin ditch sponsor that supplies Israeli army",
-          "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+          "title": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
+          "summary": "Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.",
           "source": "BBC Sport",
-          "time": "10h ago",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c204/live/e09b17d0-f887-11f1-9640-53a78e398cb4.jpg",
           "category": "Sports"
         }
       ]
@@ -402,67 +402,67 @@
   "techScience": {
     "items": [
       {
-        "title": "Justice made more music for GTA VI than the rest of their albums combined",
-        "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.",
+        "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+        "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible.",
         "source": "Tech & Science",
-        "time": "12h ago",
-        "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "time": "2h ago",
+        "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "category": "AI"
       },
       {
-        "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-        "summary": "Nintendo Switch Sports Resort features a variety of games that use the console’s motion controls, such as thumb wrestling.",
+        "title": "In 2026, AI entertainment was still too sloppy for its own good",
+        "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology.",
         "source": "Tech & Science",
-        "time": "16h ago",
-        "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "time": "2h ago",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "category": "AI"
       },
       {
-        "title": "My favorite albums of 2026",
-        "summary": "Every year I sit down and put together a list of my personal favorite albums.  It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
+        "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+        "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
         "source": "Tech & Science",
-        "time": "16h ago",
-        "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Albums-2026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "Space"
-      },
-      {
-        "title": "Sega wants players to vote on what franchise to bring back in 2027",
-        "summary": "Alex Kidd?  Space Harrier?",
-        "source": "Tech & Science",
-        "time": "16h ago",
-        "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-13-at-10.22.08-AM.png?quality=90&strip=all&crop=0%2C12.806946390384%2C100%2C74.386107219232&w=1200",
+        "time": "2h ago",
+        "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "category": "AI"
       },
       {
-        "title": "Boox’s Picco takes the tiny e-reader crown",
-        "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper.",
+        "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+        "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters.",
+        "source": "Tech & Science",
+        "time": "14h ago",
+        "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Kodiak launches daily driverless freight runs in Texas",
+        "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.",
+        "source": "Tech & Science",
+        "time": "16h ago",
+        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "The EPA is about to pull the plug on 30 years of environmental records",
+        "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive.",
         "source": "Tech & Science",
         "time": "17h ago",
-        "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
+        "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "Tech"
       },
       {
-        "title": "Why I’m returning the hottest cameras of the year",
-        "summary": "From left to right: The DJI Osmo Pocket 4P, DJI Osmo Pocket 3, and Insta360 Luna Ultra.  Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital.",
+        "title": "One label is about to change how you shop online",
+        "summary": "People know that online marketplaces sell gadgets they probably shouldn't.  Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.",
         "source": "Tech & Science",
         "time": "18h ago",
-        "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dji-osmo-pocket-4-3-insta360-luna-ultra-331A2705-10.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
-      },
-      {
-        "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-        "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world.  For more on the constantly changing world of entertainment, follow Andrew Webster.",
-        "source": "Tech & Science",
-        "time": "19h ago",
-        "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
+        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "Cybersecurity"
       }
     ],
     "isStale": false
@@ -473,7 +473,7 @@
         "title": "The best apps to make new friends right now",
         "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
         "source": "TechCrunch / The Verge",
-        "time": "12h ago",
+        "time": "1d ago",
         "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
         "category": "Social"
@@ -482,7 +482,7 @@
         "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
         "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
         "source": "TechCrunch / The Verge",
-        "time": "2d ago",
+        "time": "3d ago",
         "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/02/threads-finger-GettyImages-2232887912.jpg?w=1024",
         "category": "Instagram"
@@ -491,7 +491,7 @@
         "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
         "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
         "source": "TechCrunch / The Verge",
-        "time": "3d ago",
+        "time": "4d ago",
         "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704",
         "category": "Social"
@@ -500,7 +500,7 @@
         "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
         "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
         "source": "TechCrunch / The Verge",
-        "time": "10d ago",
+        "time": "11d ago",
         "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2166753274.jpg?resize=1200,800",
         "category": "Social"
@@ -509,7 +509,7 @@
         "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
         "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
         "source": "TechCrunch / The Verge",
-        "time": "11d ago",
+        "time": "12d ago",
         "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750",
         "category": "Social"
@@ -520,68 +520,20 @@
   "disasters": {
     "earthquakes": [
       {
-        "mag": "5.1",
-        "place": "108 km WNW of Gizo, Solomon Islands",
-        "time": "10:25 am IST",
-        "depthKm": "95.5",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-7.5759,156.0153"
+        "mag": "5.3",
+        "place": "52 km ENE of Ossora, Russia",
+        "time": "11:51 am IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=59.3804,163.9549"
       },
       {
         "mag": "5.2",
-        "place": "77 km ENE of Hihifo, Tonga",
-        "time": "07:39 am IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-15.6923,-173.1255"
-      },
-      {
-        "mag": "5.2",
-        "place": "5 km ESE of Santa Catarina Roatina, Mexico",
-        "time": "03:39 am IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=16.2543,-96.4709"
-      },
-      {
-        "mag": "5.4",
-        "place": "73 km ENE of Dingxi, China",
-        "time": "02:43 am IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=35.8443,105.3684"
-      },
-      {
-        "mag": "5.4",
-        "place": "266 km ESE of Attu Station, Alaska",
-        "time": "01:15 am IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=51.7446,176.6626"
-      },
-      {
-        "mag": "5.1",
-        "place": "144 km ESE of Kimbe, Papua New Guinea",
-        "time": "11:45 pm IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-6.1878,151.2795"
-      },
-      {
-        "mag": "5.0",
-        "place": "212 km ESE of Yigo Village, Guam",
-        "time": "02:25 pm IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=13.0897,146.7936"
-      },
-      {
-        "mag": "5.1",
-        "place": "15 km SW of Lata, Solomon Islands",
-        "time": "02:09 pm IST",
-        "depthKm": "10.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-10.8235,165.6932"
+        "place": "103 km SE of Vilyuchinsk, Russia",
+        "time": "08:23 pm IST",
+        "depthKm": "47.5",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=52.29,159.5108"
       }
     ],
     "emergencies": [
@@ -598,22 +550,22 @@
   },
   "dailyFacts": [
     {
-      "id": "wiki-2025",
+      "id": "wiki-2019",
       "category": "History",
       "emoji": "📜",
-      "title": "Historical Turning Point (2025)",
-      "fact": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
+      "title": "Historical Turning Point (2019)",
+      "fact": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Rob_Reiner"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests"
     },
     {
-      "id": "wiki-2012",
+      "id": "wiki-2013",
       "category": "History",
       "emoji": "📜",
-      "title": "Historical Turning Point (2012)",
-      "fact": "A 20-year-old gunman shot twenty children and six adult staff members in a mass shooting at Sandy Hook Elementary School in Newtown, Connecticut.",
+      "title": "Historical Turning Point (2013)",
+      "fact": "The South Sudanese Civil War began when three opposition leaders voted to boycott the meeting of the National Liberation Council in Juba.",
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
+      "sourceUrl": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War"
     },
     {
       "id": "fact-extra-3",
@@ -644,7 +596,7 @@
     }
   ],
   "mindGym": {
-    "dateSeed": "2026-12-14",
+    "dateSeed": "2026-12-15",
     "logicGrid": {
       "title": "The Campus Research Consortium",
       "description": "Four engineering students each lead a research lab, specialize in one technology domain, and use a distinct primary language. Deduce who works where!",
@@ -687,59 +639,59 @@
         }
       ],
       "clues": [
-        "The engineer working in the Tesla Center writes their core algorithms in Rust.",
-        "Kabir is researching Cybersecurity, but does not work in the Turing Lab.",
-        "The researcher coding in C++ is based at Turing Lab.",
-        "Aryan works directly in the Shannon Hub and collaborates with the AI Systems team.",
-        "The Cybersecurity specialist prefers Go for rapid prototyping."
+        "The engineer working in the Shannon Hub writes their core algorithms in Go.",
+        "Ananya is researching Quantum Comp, but does not work in the Turing Lab.",
+        "The researcher coding in Python is based at Turing Lab.",
+        "Kabir works directly in the Bhabha Core and collaborates with the AI Systems team.",
+        "The Quantum Comp specialist prefers Rust for rapid prototyping."
       ],
       "solution": [
         {
           "person": "Diya",
           "field": "AI Systems",
-          "lab": "Tesla Center",
-          "language": "Rust"
-        },
-        {
-          "person": "Kabir",
-          "field": "Cybersecurity",
-          "lab": "Bhabha Core",
+          "lab": "Shannon Hub",
           "language": "Go"
         },
         {
           "person": "Ananya",
-          "field": "Robotics",
-          "lab": "Turing Lab",
-          "language": "C++"
+          "field": "Quantum Comp",
+          "lab": "Tesla Center",
+          "language": "Rust"
         },
         {
           "person": "Aryan",
-          "field": "Quantum Comp",
-          "lab": "Shannon Hub",
+          "field": "Cybersecurity",
+          "lab": "Turing Lab",
           "language": "Python"
+        },
+        {
+          "person": "Kabir",
+          "field": "Robotics",
+          "lab": "Bhabha Core",
+          "language": "C++"
         }
       ]
     },
     "sudoku": {
       "medium": {
-        "initial": "020608000580009700000040000370000500600000004008000013000020000009800036000306090",
-        "solution": "123678945584239761967145328372418596695723184418956213741529837259881436836396492"
+        "initial": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+        "solution": "534678912672195348198342567859761423426853791713924856961537284287419635345286179"
       },
       "hard": {
-        "initial": "000600000706000000000400107000008071000000000130200000602005000000000409000001000",
-        "solution": "241687593796531842385429167429358671568174923137296584612945738873862415954713286"
+        "initial": "000000012000000003002300400001800005060070800000009000008500000900040500470006000",
+        "solution": "683495712145728963792316458231864975564973821879152346318527694926841537457239180"
       }
     },
     "numberCipher": {
       "numbers": [
+        10,
+        2,
         5,
-        4,
-        6,
-        3,
-        50,
+        8,
+        75,
         100
       ],
-      "target": 341,
+      "target": 282,
       "operations": [
         "+",
         "-",
@@ -813,24 +765,6 @@
     "patternMaster": [
       {
         "sequence": [
-          "3",
-          "5",
-          "9",
-          "17",
-          "33",
-          "?"
-        ],
-        "answer": "65",
-        "options": [
-          "63",
-          "65",
-          "66",
-          "72"
-        ],
-        "explanation": "Each term is 2 × previous − 1 (or differences are powers of 2: +2, +4, +8, +16, +32)."
-      },
-      {
-        "sequence": [
           "1",
           "8",
           "27",
@@ -846,6 +780,24 @@
           "343"
         ],
         "explanation": "Cubes of consecutive integers: 1³, 2³, 3³, 4³, 5³, 6³ = 216."
+      },
+      {
+        "sequence": [
+          "2",
+          "6",
+          "12",
+          "20",
+          "30",
+          "?"
+        ],
+        "answer": "42",
+        "options": [
+          "40",
+          "42",
+          "44",
+          "48"
+        ],
+        "explanation": "Difference increases by 2 each step: +4, +6, +8, +10, +12."
       },
       {
         "sequence": [
@@ -867,21 +819,21 @@
       },
       {
         "sequence": [
-          "2",
-          "6",
-          "12",
-          "20",
-          "30",
+          "3",
+          "5",
+          "9",
+          "17",
+          "33",
           "?"
         ],
-        "answer": "42",
+        "answer": "65",
         "options": [
-          "40",
-          "42",
-          "44",
-          "48"
+          "63",
+          "65",
+          "66",
+          "72"
         ],
-        "explanation": "Difference increases by 2 each step: +4, +6, +8, +10, +12."
+        "explanation": "Each term is 2 × previous − 1 (or differences are powers of 2: +2, +4, +8, +16, +32)."
       }
     ],
     "wordForge": {
@@ -902,33 +854,33 @@
   "dhyan": {
     "verseOfTheDay": {
       "chapter": 6,
-      "verse": 19,
-      "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः॥",
-      "transliteration": "yathā dīpo nivāta-stho neṅgate sopamā smṛtā |\nyogino yata-cittasya yuñjato yogam ātmanaḥ ||",
-      "english": "As a lamp in a windless place does not flicker, so the disciplined mind of a yogi engaged in meditation on the Self remains steadily focused.",
-      "theme": "Unwavering Single-Pointed Concentration"
+      "verse": 26,
+      "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत्॥",
+      "transliteration": "yato yato niścarati manaś cañcalam asthiram |\ntatas tato niyamyaitad ātmany eva vaśaṁ nayet ||",
+      "english": "From wherever the mind wanders due to its flickering and unsteady nature, one must certainly withdraw it and bring it back under the control of the Self.",
+      "theme": "Gentle Recalibration of Distracted Attention"
     },
     "thoughtOfTheDay": {
-      "title": "Pratipaksha Bhavana (Countering Negative Impulses)",
-      "source": "Patanjali Yoga Sutras 2.33",
-      "quote": "वितर्कबाधने प्रतिपक्षभावनम् — When negative or distractive thoughts arise, cultivate the opposite.",
-      "reflection": "When the urge to grab your phone strikes out of boredom, immediately counter it with a physical pause: take three deep conscious breaths and remind yourself of the high-value project you are building today."
+      "title": "Abhyasa and Vairagya (Practice and Detachment)",
+      "source": "Bhagavad Gita 6.35",
+      "quote": "अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते — The restless mind is curbed by relentless practice and non-attachment.",
+      "reflection": "Skill in engineering and peace in life do not arrive magically; they are forged through daily incremental practice (abhyasa) and the courage to release non-essential drama (vairagya)."
     },
     "dailyMantra": {
-      "name": "Gayatri Mantra",
-      "sanskrit": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥",
-      "transliteration": "oṁ bhūr bhuvaḥ svaḥ | tat savitur vareṇyaṁ | bhargo devasya dhīmahi | dhiyo yo naḥ pracodayāt ||",
-      "meaning": "We meditate upon the supreme effulgence of that luminous creator (Savitur) who pervades the physical, subtle, and celestial realms. May that Divine Light illuminate and awaken our intellect.",
-      "benefit": "Awakens cognitive clarity, dispels intellectual fog, and sharpens analytical intuition."
+      "name": "Maha Mrityunjaya Mantra",
+      "sanskrit": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृremote त्योर्मुक्षीय मामृतात्॥",
+      "transliteration": "oṁ tryambakaṁ yajāmahe sugandhiṁ puṣṭi-vardhanam | urvārukam iva bandhanān mṛtyor mukṣīya māmṛtāt ||",
+      "meaning": "We revere the Three-Eyed Lord Shiva, the fragrant nourisher of all beings. As a ripe melon effortlessly detaches from its vine, may we be freed from fear, limitation, and mortality into immortality.",
+      "benefit": "Instills deep fearlessness, resilience against life's storms, and emotional grounding."
     },
     "panchang": {
-      "tithi": "Shukla Paksha Panchami",
+      "tithi": "Shukla Paksha Saptami",
       "paksha": "Shukla Paksha",
-      "nakshatra": "Krittika",
+      "nakshatra": "Rohini",
       "masa": "Margashirsha / Pausha",
       "vikramSamvat": "Vikram Samvat 2083",
-      "formatted": "Shukla Paksha Panchami • Krittika Nakshatra • Margashirsha / Pausha • Vikram Samvat 2083",
-      "dailyThoughtDate": "14 Dec 2026"
+      "formatted": "Shukla Paksha Saptami • Rohini Nakshatra • Margashirsha / Pausha • Vikram Samvat 2083",
+      "dailyThoughtDate": "15 Dec 2026"
     }
   }
 }
