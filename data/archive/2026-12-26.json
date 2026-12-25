@@ -1,0 +1,912 @@
+{
+  "meta": {
+    "lastUpdated": "2026-12-25T23:09:36.484Z",
+    "lastUpdatedIST": "Saturday, 26 Dec 2026, 04:39 am IST",
+    "istDateStr": "2026-12-26",
+    "targetMidnightIST": "2026-12-26T18:30:00.000Z",
+    "title": "Daily Brief",
+    "tagline": "Your 10-minute morning lens on the world, sports, tech, mind, and spirit."
+  },
+  "worldPulse": {
+    "regions": {
+      "india": [
+        {
+          "title": "India, Nepal committed to taking ties to new heights: Modi",
+          "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+          "source": "The Hindu",
+          "time": "2h ago",
+          "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
+          "category": "india"
+        },
+        {
+          "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+          "summary": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.",
+          "source": "The Hindu",
+          "time": "3h ago",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/r2i7bm/article71857439.ece/alternates/LANDSCAPE_1200/18-KASHMIR%20BELIEF%20RAMADAN-SGR-20-02-2026.JPG",
+          "category": "india"
+        },
+        {
+          "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+          "summary": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
+          "source": "The Hindu",
+          "time": "3h ago",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg",
+          "category": "india"
+        }
+      ],
+      "usa": [
+        {
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+          "source": "BBC News US",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+          "category": "usa"
+        },
+        {
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+          "source": "BBC News US",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+          "category": "usa"
+        },
+        {
+          "title": "US-China trade truce extended by six months",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "source": "BBC News US",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+          "category": "usa"
+        }
+      ],
+      "uk": [
+        {
+          "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+          "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+          "source": "BBC News UK",
+          "time": "7h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
+          "category": "uk"
+        },
+        {
+          "title": "Camilla misses traditional service at Sandringham due to flu",
+          "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+          "source": "BBC News UK",
+          "time": "8h ago",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
+          "category": "uk"
+        },
+        {
+          "title": "UK sees one of its mildest Christmas Days on record",
+          "summary": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
+          "source": "BBC News UK",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg",
+          "category": "uk"
+        }
+      ],
+      "europe": [
+        {
+          "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+          "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+          "source": "DW Europe",
+          "time": "4h ago",
+          "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/79701498_6.jpg",
+          "category": "europe"
+        },
+        {
+          "title": "Georgia's surrogacy industry is booming, but at what cost?",
+          "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022.  DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+          "source": "DW Europe",
+          "time": "12h ago",
+          "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/61447203_6.jpg",
+          "category": "europe"
+        },
+        {
+          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+          "source": "DW Europe",
+          "time": "2d ago",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/75225060_6.jpg",
+          "category": "europe"
+        }
+      ],
+      "middleEast": [
+        {
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+          "source": "Al Jazeera",
+          "time": "55m ago",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
+          "category": "middleEast"
+        },
+        {
+          "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+          "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+          "source": "Al Jazeera",
+          "time": "1h ago",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMITIAZ-HORIZONTAL-THUMB-1798235848.jpg?resize=1920%2C1080&quality=80",
+          "category": "middleEast"
+        },
+        {
+          "title": "UK homeless remain on streets despite PM’s festive pledge",
+          "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+          "source": "Al Jazeera",
+          "time": "2h ago",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798232157.jpg?resize=1920%2C1080&quality=80",
+          "category": "middleEast"
+        }
+      ],
+      "russiaUkraine": [
+        {
+          "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+          "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?",
+          "source": "DW Europe",
+          "time": "4h ago",
+          "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/79701498_6.jpg",
+          "category": "Russia-Ukraine"
+        },
+        {
+          "title": "Georgia's surrogacy industry is booming, but at what cost?",
+          "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022.  DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+          "source": "DW Europe",
+          "time": "12h ago",
+          "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/61447203_6.jpg",
+          "category": "Russia-Ukraine"
+        },
+        {
+          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+          "source": "DW Europe",
+          "time": "2d ago",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/75225060_6.jpg",
+          "category": "Russia-Ukraine"
+        }
+      ],
+      "chinaAsiaPacific": [
+        {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+          "source": "BBC News Asia",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+          "category": "asia"
+        },
+        {
+          "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+          "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+          "source": "BBC News Asia",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
+          "category": "asia"
+        },
+        {
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+          "source": "BBC News Asia",
+          "time": "2d ago",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
+          "category": "asia"
+        }
+      ],
+      "africa": [
+        {
+          "title": "The Nairobi roundabout home to 50 churches",
+          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+          "source": "BBC News Africa",
+          "time": "23h ago",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+          "source": "BBC News Africa",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+          "source": "BBC News Africa",
+          "time": "23h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+          "category": "africa"
+        }
+      ],
+      "latinAmerica": [
+        {
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+          "source": "BBC Latin America",
+          "time": "2d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+          "category": "latinAmerica"
+        },
+        {
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+          "source": "BBC Latin America",
+          "time": "3d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+          "category": "latinAmerica"
+        },
+        {
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+          "source": "BBC Latin America",
+          "time": "2d ago",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+          "category": "latinAmerica"
+        }
+      ]
+    },
+    "ongoingTracker": [
+      {
+        "topic": "Russia - Ukraine War & European Defense",
+        "status": "Active Artillery & Drone Engagements",
+        "whatChanged": "European allies announce accelerated air-defense ammunition shipments amid cold-weather logistics shifts.",
+        "lastUpdated": "Today"
+      },
+      {
+        "topic": "Middle East Diplomatic Talks & Regional Security",
+        "status": "High-level Mediations",
+        "whatChanged": "Regional envoys continue ceasefire and humanitarian corridor framework discussions in Cairo and Doha.",
+        "lastUpdated": "Today"
+      },
+      {
+        "topic": "Global AI Regulatory Frameworks & Chip Exports",
+        "status": "Policy Enactment",
+        "whatChanged": "US and EU tech regulators finalize joint guidelines for advanced semiconductor safety evaluations.",
+        "lastUpdated": "Today"
+      },
+      {
+        "topic": "Global Clean Energy & Grid Transition Summit",
+        "status": "Negotiations Ongoing",
+        "whatChanged": "Developing economies secure new multilateral financing commitments for grid modernization and energy storage.",
+        "lastUpdated": "Today"
+      }
+    ],
+    "isStale": false
+  },
+  "sports": {
+    "achievementOfTheDay": {
+      "title": "World Record & Peak Endurance Milestone",
+      "athleteOrTeam": "Global Sports Spotlight",
+      "achievement": "Record-setting performance in international championship trials",
+      "detail": "Dominant tactical execution saw benchmark milestones shattered, showcasing extraordinary conditioning and technical precision.",
+      "source": "BBC Sport / World Athletics",
+      "url": "https://www.bbc.com/sport"
+    },
+    "categories": {
+      "cricket": [
+        {
+          "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
+          "summary": "The Karnataka allrounder hit five sixes in an over to score a 53-ball hundred against Tripura",
+          "source": "ESPNcricinfo",
+          "time": "6h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/426600/426601.jpg",
+          "category": "Cricket"
+        },
+        {
+          "title": "South Africa bank on T20I pedigree to challenge strong India",
+          "summary": "South Africa have had ample T20I success this year and will be challenged by India, who have excelled under Mandhana",
+          "source": "ESPNcricinfo",
+          "time": "8h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
+          "category": "Cricket"
+        },
+        {
+          "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
+          "summary": "\"To be sitting here now on the verge of 100 games is obviously really special and something I'm extremely proud of,\" he says",
+          "source": "ESPNcricinfo",
+          "time": "10h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/427100/427176.jpg",
+          "category": "Cricket"
+        }
+      ],
+      "football": [
+        {
+          "title": "66 goals in 10 games - the most remarkable day in English football history?",
+          "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+          "source": "BBC Sport",
+          "time": "11h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
+          "category": "Football"
+        },
+        {
+          "title": "Name every team who has played in the Premier League",
+          "summary": "Fifty-one teams have played in at least one Premier League season, but can you name them all? Good luck!",
+          "source": "BBC Sport",
+          "time": "298d ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f50b/live/392dfbb0-fefa-11f1-83aa-1be806eb3ef7.png",
+          "category": "Football"
+        },
+        {
+          "title": "Will you beat our mega football nicknames quiz?",
+          "summary": "Do you know your Red Devils from your Saints? How about your Magpies from your Robins?",
+          "source": "BBC Sport",
+          "time": "133d ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91b0/live/d7a1e590-95a5-11f1-a7ab-8b30adf0800a.png",
+          "category": "Football"
+        }
+      ],
+      "tennis": [],
+      "general": [
+        {
+          "title": "Take on BBC Sport's Christmas crossword",
+          "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+          "source": "BBC Sport",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+          "category": "Sports"
+        },
+        {
+          "title": "The 26 best sports photos of 2026 - and the stories behind them",
+          "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+          "source": "BBC Sport",
+          "time": "14h ago",
+          "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
+          "category": "Sports"
+        },
+        {
+          "title": "Tribe out of tour after Christmas Eve eye surgery",
+          "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+          "source": "BBC Sport",
+          "time": "13h ago",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+          "category": "Sports"
+        }
+      ]
+    },
+    "latestScores": [
+      {
+        "match": "India vs Australia (Series)",
+        "result": "IND lead series 2-1 with clinical bowling display",
+        "status": "Recent"
+      },
+      {
+        "match": "Premier League: Arsenal vs Chelsea",
+        "result": "2 - 1 (Full Time)",
+        "status": "Completed"
+      },
+      {
+        "match": "ATP World Tour Finals",
+        "result": "Sinner def. Alcaraz 6-4, 7-6",
+        "status": "Finals"
+      }
+    ],
+    "isStale": false
+  },
+  "techScience": {
+    "items": [
+      {
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "summary": "A different kind of Negroni.  I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks.",
+        "source": "Tech & Science",
+        "time": "10h ago",
+        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+        "source": "Tech & Science",
+        "time": "11h ago",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "Hardware"
+      },
+      {
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "summary": "A VW ID.  Polo electric automobile and a VW ID.",
+        "source": "Tech & Science",
+        "time": "11h ago",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "Tech"
+      },
+      {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+        "source": "Tech & Science",
+        "time": "1d ago",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+        "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort.",
+        "source": "Tech & Science",
+        "time": "1d ago",
+        "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+        "source": "Tech & Science",
+        "time": "1d ago",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+        "summary": "With a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th.",
+        "source": "Tech & Science",
+        "time": "1d ago",
+        "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      }
+    ],
+    "isStale": false
+  },
+  "socialTrends": {
+    "items": [
+      {
+        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+        "source": "TechCrunch / The Verge",
+        "time": "1d ago",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+        "category": "Social"
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "source": "TechCrunch / The Verge",
+        "time": "3d ago",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+        "category": "Social"
+      },
+      {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "source": "TechCrunch / The Verge",
+        "time": "3d ago",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+        "category": "Social"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "source": "TechCrunch / The Verge",
+        "time": "4d ago",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+        "category": "Social"
+      },
+      {
+        "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+        "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+        "source": "TechCrunch / The Verge",
+        "time": "8d ago",
+        "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
+        "category": "TikTok"
+      }
+    ],
+    "isStale": false
+  },
+  "disasters": {
+    "earthquakes": [
+      {
+        "mag": "5.5",
+        "place": "199 km N of Palu, Indonesia",
+        "time": "03:22 am IST",
+        "depthKm": "35.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=0.8933,119.93"
+      },
+      {
+        "mag": "5.0",
+        "place": "South Sandwich Islands region",
+        "time": "05:15 pm IST",
+        "depthKm": "114.6",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-56.0527,-27.7758"
+      },
+      {
+        "mag": "5.1",
+        "place": "173 km ESE of Gizo, Solomon Islands",
+        "time": "02:46 pm IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-8.9773,158.1527"
+      }
+    ],
+    "emergencies": [
+      {
+        "title": "Global Weather Pattern & Storm Trajectory Monitoring",
+        "summary": "Meteorological agencies track active coastal low-pressure systems with orderly emergency advisories and preparedness protocols in effect.",
+        "region": "Global Monitoring",
+        "status": "Factual Advisory",
+        "source": "World Meteorological Organization",
+        "url": "https://public.wmo.int"
+      }
+    ],
+    "isStale": false
+  },
+  "dailyFacts": [
+    {
+      "id": "wiki-2025",
+      "category": "History",
+      "emoji": "📜",
+      "title": "Historical Turning Point (2025)",
+      "fact": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations"
+    },
+    {
+      "id": "wiki-2015",
+      "category": "History",
+      "emoji": "📜",
+      "title": "Historical Turning Point (2015)",
+      "fact": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2015_Garland%E2%80%93Rowlett_tornado"
+    },
+    {
+      "id": "fact-extra-3",
+      "category": "Geography",
+      "emoji": "🌍",
+      "title": "Oceanic Depths & Light",
+      "fact": "Over 90% of Earth’s habitable living space exists within the deep oceans, where sunlight completely vanishes beyond 200 meters down.",
+      "source": "NOAA Ocean Exploration",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/"
+    },
+    {
+      "id": "fact-extra-4",
+      "category": "Science",
+      "emoji": "🔬",
+      "title": "Quantum Entanglement Precision",
+      "fact": "Modern atomic clocks lose less than one second every 300 million years by measuring quantum state transitions of strontium atoms.",
+      "source": "NIST Quantum Physics",
+      "sourceUrl": "https://www.nist.gov/"
+    },
+    {
+      "id": "fact-extra-5",
+      "category": "Human Body",
+      "emoji": "🧠",
+      "title": "Mitochondrial Lineage",
+      "fact": "All human mitochondrial DNA is inherited almost exclusively through the maternal line, tracing back to a common ancestral maternal lineage.",
+      "source": "Nature Genetics",
+      "sourceUrl": "https://www.nature.com/"
+    }
+  ],
+  "mindGym": {
+    "dateSeed": "2026-12-26",
+    "logicGrid": {
+      "title": "The Campus Research Consortium",
+      "description": "Four engineering students each lead a research lab, specialize in one technology domain, and use a distinct primary language. Deduce who works where!",
+      "categories": [
+        {
+          "name": "Person",
+          "items": [
+            "Aryan",
+            "Diya",
+            "Kabir",
+            "Ananya"
+          ]
+        },
+        {
+          "name": "Field",
+          "items": [
+            "AI Systems",
+            "Quantum Comp",
+            "Robotics",
+            "Cybersecurity"
+          ]
+        },
+        {
+          "name": "Lab",
+          "items": [
+            "Turing Lab",
+            "Tesla Center",
+            "Bhabha Core",
+            "Shannon Hub"
+          ]
+        },
+        {
+          "name": "Language",
+          "items": [
+            "Rust",
+            "Python",
+            "C++",
+            "Go"
+          ]
+        }
+      ],
+      "clues": [
+        "The engineer working in the Shannon Hub writes their core algorithms in C++.",
+        "Ananya is researching AI Systems, but does not work in the Turing Lab.",
+        "The researcher coding in Rust is based at Turing Lab.",
+        "Aryan works directly in the Tesla Center and collaborates with the Cybersecurity team.",
+        "The AI Systems specialist prefers Python for rapid prototyping."
+      ],
+      "solution": [
+        {
+          "person": "Kabir",
+          "field": "Cybersecurity",
+          "lab": "Shannon Hub",
+          "language": "C++"
+        },
+        {
+          "person": "Ananya",
+          "field": "AI Systems",
+          "lab": "Bhabha Core",
+          "language": "Python"
+        },
+        {
+          "person": "Diya",
+          "field": "Quantum Comp",
+          "lab": "Turing Lab",
+          "language": "Rust"
+        },
+        {
+          "person": "Aryan",
+          "field": "Robotics",
+          "lab": "Tesla Center",
+          "language": "Go"
+        }
+      ]
+    },
+    "sudoku": {
+      "medium": {
+        "initial": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+        "solution": "534678912672195348198342567859761423426853791713924856961537284287419635345286179"
+      },
+      "hard": {
+        "initial": "000000012000000003002300400001800005060070800000009000008500000900040500470006000",
+        "solution": "683495712145728963792316458231864975564973821879152346318527694926841537457239180"
+      }
+    },
+    "numberCipher": {
+      "numbers": [
+        5,
+        6,
+        9,
+        4,
+        50,
+        25
+      ],
+      "target": 187,
+      "operations": [
+        "+",
+        "-",
+        "*",
+        "/"
+      ],
+      "timeLimitSeconds": 90
+    },
+    "mentalMath": [
+      {
+        "q": "17 × 8",
+        "a": 136,
+        "level": 1
+      },
+      {
+        "q": "240 ÷ 15",
+        "a": 16,
+        "level": 1
+      },
+      {
+        "q": "14 × 16",
+        "a": 224,
+        "level": 2
+      },
+      {
+        "q": "19²",
+        "a": 361,
+        "level": 2
+      },
+      {
+        "q": "15% of 640",
+        "a": 96,
+        "level": 2
+      },
+      {
+        "q": "25% of 880",
+        "a": 220,
+        "level": 2
+      },
+      {
+        "q": "√676",
+        "a": 26,
+        "level": 3
+      },
+      {
+        "q": "35 × 45",
+        "a": 1575,
+        "level": 3
+      },
+      {
+        "q": "3/8 of 192",
+        "a": 72,
+        "level": 3
+      },
+      {
+        "q": "2.5 × 84",
+        "a": 210,
+        "level": 3
+      },
+      {
+        "q": "23²",
+        "a": 529,
+        "level": 4
+      },
+      {
+        "q": "18 × 22",
+        "a": 396,
+        "level": 4
+      }
+    ],
+    "patternMaster": [
+      {
+        "sequence": [
+          "Z",
+          "X",
+          "U",
+          "Q",
+          "L",
+          "?"
+        ],
+        "answer": "F",
+        "options": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "explanation": "Decreasing letter steps: −2, −3, −4, −5, −6 (L − 6 = F)."
+      },
+      {
+        "sequence": [
+          "2",
+          "6",
+          "12",
+          "20",
+          "30",
+          "?"
+        ],
+        "answer": "42",
+        "options": [
+          "40",
+          "42",
+          "44",
+          "48"
+        ],
+        "explanation": "Difference increases by 2 each step: +4, +6, +8, +10, +12."
+      },
+      {
+        "sequence": [
+          "1",
+          "8",
+          "27",
+          "64",
+          "125",
+          "?"
+        ],
+        "answer": "216",
+        "options": [
+          "196",
+          "216",
+          "256",
+          "343"
+        ],
+        "explanation": "Cubes of consecutive integers: 1³, 2³, 3³, 4³, 5³, 6³ = 216."
+      },
+      {
+        "sequence": [
+          "3",
+          "5",
+          "9",
+          "17",
+          "33",
+          "?"
+        ],
+        "answer": "65",
+        "options": [
+          "63",
+          "65",
+          "66",
+          "72"
+        ],
+        "explanation": "Each term is 2 × previous − 1 (or differences are powers of 2: +2, +4, +8, +16, +32)."
+      }
+    ],
+    "wordForge": {
+      "anagram": {
+        "scramble": "HYTGINOPRCA",
+        "solution": "CRYPTOGRAPHY",
+        "hint": "Field of secure communication and mathematical ciphers",
+        "category": "Engineering & ICT"
+      },
+      "wordLadder": {
+        "start": "CODE",
+        "target": "DATA",
+        "optimalSteps": 3,
+        "hint": "Change one letter at a time to form valid words: CODE -> CORE -> DORE -> DARE -> DATA"
+      }
+    }
+  },
+  "dhyan": {
+    "verseOfTheDay": {
+      "chapter": 6,
+      "verse": 5,
+      "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+      "transliteration": "uddhared ātmanātmānaṁ nātmānam avasādayet |\nātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ ||",
+      "english": "One must elevate oneself by one's own mind, not degrade oneself. The mind is the friend of the conditioned soul, and its enemy as well.",
+      "theme": "Self-Mastery: Befriending Your Mind"
+    },
+    "thoughtOfTheDay": {
+      "title": "Aham Brahmasmi (The Radiance of Inner Strength)",
+      "source": "Brihadaranyaka Upanishad 1.4.10",
+      "quote": "अहं ब्रह्मास्मि — I am the Divine Reality.",
+      "reflection": "You carry within you the creative potential of the entire cosmos. Do not diminish yourself into a passive consumer of algorithmic feeds. Be a creator, a problem solver, and an instrument of clarity."
+    },
+    "dailyMantra": {
+      "name": "Gayatri Mantra",
+      "sanskrit": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥",
+      "transliteration": "oṁ bhūr bhuvaḥ svaḥ | tat savitur vareṇyaṁ | bhargo devasya dhīmahi | dhiyo yo naḥ pracodayāt ||",
+      "meaning": "We meditate upon the supreme effulgence of that luminous creator (Savitur) who pervades the physical, subtle, and celestial realms. May that Divine Light illuminate and awaken our intellect.",
+      "benefit": "Awakens cognitive clarity, dispels intellectual fog, and sharpens analytical intuition."
+    },
+    "panchang": {
+      "tithi": "Krishna Paksha Dwitiya",
+      "paksha": "Krishna Paksha",
+      "nakshatra": "Chitra",
+      "masa": "Margashirsha / Pausha",
+      "vikramSamvat": "Vikram Samvat 2083",
+      "formatted": "Krishna Paksha Dwitiya • Chitra Nakshatra • Margashirsha / Pausha • Vikram Samvat 2083",
+      "dailyThoughtDate": "25 Dec 2026"
+    }
+  }
+}
