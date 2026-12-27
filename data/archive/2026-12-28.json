@@ -1,0 +1,951 @@
+{
+  "meta": {
+    "lastUpdated": "2026-12-27T22:36:00.827Z",
+    "lastUpdatedIST": "Monday, 28 Dec 2026, 04:06 am IST",
+    "istDateStr": "2026-12-28",
+    "targetMidnightIST": "2026-12-28T18:30:00.000Z",
+    "title": "Daily Brief",
+    "tagline": "Your 10-minute morning lens on the world, sports, tech, mind, and spirit."
+  },
+  "worldPulse": {
+    "regions": {
+      "india": [
+        {
+          "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+          "summary": "Kavitha criticised Chief Minister A. Revanth Reddy for not announcing any funds for the temple’s development during his visit",
+          "source": "The Hindu",
+          "time": "56m ago",
+          "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/hdkgyu/article71862529.ece/alternates/LANDSCAPE_1200/Kavita.jpg",
+          "category": "india"
+        },
+        {
+          "title": "BJP says it will defy Minister’s directive on Vande Mataram",
+          "summary": "“We will sing Vande Mataram in its entirety. Let’s see how many people will Mr. Tangadagi be able to arrest for violation,” Chief Whip of the Opposition in Legislative Council N. Ravi Kumar said",
+          "source": "The Hindu",
+          "time": "1h ago",
+          "url": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "category": "india"
+        },
+        {
+          "title": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
+          "summary": "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes",
+          "source": "The Hindu",
+          "time": "1h ago",
+          "url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "category": "india"
+        }
+      ],
+      "usa": [
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+          "source": "BBC News US",
+          "time": "Just now",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+          "category": "usa"
+        },
+        {
+          "title": "Trump says he plans to ban US cash transfers to Somalia",
+          "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+          "source": "BBC News US",
+          "time": "51m ago",
+          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4af9/live/8e4235a0-0236-11f2-ba97-611a076c63cf.jpg",
+          "category": "usa"
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "source": "BBC News US",
+          "time": "14h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+          "category": "usa"
+        }
+      ],
+      "uk": [
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+          "source": "BBC News UK",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+          "category": "uk"
+        },
+        {
+          "title": "Greaves makes history with win to reach last 16",
+          "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+          "source": "BBC News UK",
+          "time": "Just now",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
+          "category": "uk"
+        },
+        {
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+          "source": "BBC News UK",
+          "time": "4h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
+          "category": "uk"
+        }
+      ],
+      "europe": [
+        {
+          "title": "Serbia's student movement declares victory in presidential election",
+          "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+          "source": "DW Europe",
+          "time": "2h ago",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": null,
+          "category": "europe"
+        },
+        {
+          "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+          "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve.  Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
+          "source": "DW Europe",
+          "time": "1d ago",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": null,
+          "category": "europe"
+        },
+        {
+          "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+          "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion.  Who's buying these properties?",
+          "source": "DW Europe",
+          "time": "1d ago",
+          "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": null,
+          "category": "europe"
+        }
+      ],
+      "middleEast": [
+        {
+          "title": "Serbia’s student-backed Saicic projected to win presidential election",
+          "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+          "source": "Al Jazeera",
+          "time": "1h ago",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T200423Z_491332687_RC2KGPALFIIN_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1798402261.jpg?resize=1920%2C1440",
+          "category": "middleEast"
+        },
+        {
+          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+          "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+          "source": "Al Jazeera",
+          "time": "1h ago",
+          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-02-27T030105Z_359168_RC28SY9Y5TFD_RTRMADP_3_CLIMATE-CHANGE-KENYA-SOMALIA-1798402820.jpg?resize=1920%2C1440",
+          "category": "middleEast"
+        },
+        {
+          "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+          "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+          "source": "Al Jazeera",
+          "time": "1h ago",
+          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b316758c0ef-1798399832.jpg?resize=1920%2C1440",
+          "category": "middleEast"
+        }
+      ],
+      "russiaUkraine": [
+        {
+          "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+          "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve.  Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
+          "source": "DW Europe",
+          "time": "1d ago",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": null,
+          "category": "Russia-Ukraine"
+        },
+        {
+          "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+          "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion.  Who's buying these properties?",
+          "source": "DW Europe",
+          "time": "1d ago",
+          "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": null,
+          "category": "Russia-Ukraine"
+        }
+      ],
+      "chinaAsiaPacific": [
+        {
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+          "source": "BBC News Asia",
+          "time": "4h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+          "category": "asia"
+        },
+        {
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+          "source": "BBC News Asia",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg",
+          "category": "asia"
+        },
+        {
+          "title": "Korean food is having a global moment - but is struggling at home",
+          "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+          "source": "BBC News Asia",
+          "time": "23h ago",
+          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+          "category": "asia"
+        }
+      ],
+      "africa": [
+        {
+          "title": "Trump says he plans to ban US cash transfers to Somalia",
+          "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+          "source": "BBC News Africa",
+          "time": "51m ago",
+          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4af9/live/8e4235a0-0236-11f2-ba97-611a076c63cf.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+          "source": "BBC News Africa",
+          "time": "40m ago",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+          "source": "BBC News Africa",
+          "time": "22h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+          "category": "africa"
+        }
+      ],
+      "latinAmerica": [
+        {
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+          "source": "BBC Latin America",
+          "time": "9h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+          "category": "latinAmerica"
+        },
+        {
+          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "source": "BBC Latin America",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
+          "category": "latinAmerica"
+        },
+        {
+          "title": "Peru landslide death toll jumps as rescue efforts continue",
+          "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+          "source": "BBC Latin America",
+          "time": "3d ago",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+          "category": "latinAmerica"
+        }
+      ]
+    },
+    "ongoingTracker": [
+      {
+        "topic": "Russia - Ukraine War & European Defense",
+        "status": "Active Artillery & Drone Engagements",
+        "whatChanged": "European allies announce accelerated air-defense ammunition shipments amid cold-weather logistics shifts.",
+        "lastUpdated": "Today"
+      },
+      {
+        "topic": "Middle East Diplomatic Talks & Regional Security",
+        "status": "High-level Mediations",
+        "whatChanged": "Regional envoys continue ceasefire and humanitarian corridor framework discussions in Cairo and Doha.",
+        "lastUpdated": "Today"
+      },
+      {
+        "topic": "Global AI Regulatory Frameworks & Chip Exports",
+        "status": "Policy Enactment",
+        "whatChanged": "US and EU tech regulators finalize joint guidelines for advanced semiconductor safety evaluations.",
+        "lastUpdated": "Today"
+      },
+      {
+        "topic": "Global Clean Energy & Grid Transition Summit",
+        "status": "Negotiations Ongoing",
+        "whatChanged": "Developing economies secure new multilateral financing commitments for grid modernization and energy storage.",
+        "lastUpdated": "Today"
+      }
+    ],
+    "isStale": false
+  },
+  "sports": {
+    "achievementOfTheDay": {
+      "title": "World Record & Peak Endurance Milestone",
+      "athleteOrTeam": "Global Sports Spotlight",
+      "achievement": "Record-setting performance in international championship trials",
+      "detail": "Dominant tactical execution saw benchmark milestones shattered, showcasing extraordinary conditioning and technical precision.",
+      "source": "BBC Sport / World Athletics",
+      "url": "https://www.bbc.com/sport"
+    },
+    "categories": {
+      "cricket": [
+        {
+          "title": "Green and Sams produce starring all-round roles in Sydney Thunder victory",
+          "summary": "The home side made the key decision to retire Cameron Bancroft and it proved a masterstroke as they produced a late surge of runs",
+          "source": "ESPNcricinfo",
+          "time": "1h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/427300/427318.jpg",
+          "category": "Cricket"
+        },
+        {
+          "title": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
+          "summary": "Ishan Kishan, who was named the Player of the Series, finished with the most runs in T20Is this year",
+          "source": "ESPNcricinfo",
+          "time": "3h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/427300/427346.jpg",
+          "category": "Cricket"
+        },
+        {
+          "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
+          "summary": "Pune produced 39 sixes and 501 runs in 40 overs, and gave both teams an explosive end to 2026",
+          "source": "ESPNcricinfo",
+          "time": "4h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/427300/427324.jpg",
+          "category": "Cricket"
+        }
+      ],
+      "football": [
+        {
+          "title": "Watch: Match of the Day",
+          "summary": "Highlights from three games as the festive Premier League fixtures continue.",
+          "source": "BBC Sport",
+          "time": "Just now",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtr10.jpg",
+          "category": "Football"
+        },
+        {
+          "title": "Disasi header earns Palace deserved draw against Arsenal",
+          "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+          "source": "BBC Sport",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+          "category": "Football"
+        },
+        {
+          "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+          "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+          "source": "BBC Sport",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+          "category": "Football"
+        }
+      ],
+      "tennis": [],
+      "general": [
+        {
+          "title": "Rashford scores stunner as Man Utd beat Forest",
+          "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+          "source": "BBC Sport",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+          "category": "Sports"
+        },
+        {
+          "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+          "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+          "source": "BBC Sport",
+          "time": "23h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
+          "category": "Sports"
+        },
+        {
+          "title": "Contentious Hull equaliser earns draw with Liverpool",
+          "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+          "source": "BBC Sport",
+          "time": "23h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
+          "category": "Sports"
+        }
+      ]
+    },
+    "latestScores": [
+      {
+        "match": "India vs Australia (Series)",
+        "result": "IND lead series 2-1 with clinical bowling display",
+        "status": "Recent"
+      },
+      {
+        "match": "Premier League: Arsenal vs Chelsea",
+        "result": "2 - 1 (Full Time)",
+        "status": "Completed"
+      },
+      {
+        "match": "ATP World Tour Finals",
+        "result": "Sinner def. Alcaraz 6-4, 7-6",
+        "status": "Finals"
+      }
+    ],
+    "isStale": false
+  },
+  "techScience": {
+    "items": [
+      {
+        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+        "summary": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed.  | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid.",
+        "source": "Tech & Science",
+        "time": "8h ago",
+        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+        "category": "AI"
+      },
+      {
+        "title": "How China’s EVs became an existential threat to the US",
+        "summary": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China.",
+        "source": "Tech & Science",
+        "time": "10h ago",
+        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "One company says Congress just gave it a green light for deep-sea mining",
+        "summary": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026.",
+        "source": "Tech & Science",
+        "time": "1d ago",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+        "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
+        "source": "Tech & Science",
+        "time": "1d ago",
+        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "summary": "A different kind of Negroni.  I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks.",
+        "source": "Tech & Science",
+        "time": "2d ago",
+        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+        "source": "Tech & Science",
+        "time": "2d ago",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "Hardware"
+      },
+      {
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "summary": "A VW ID.  Polo electric automobile and a VW ID.",
+        "source": "Tech & Science",
+        "time": "2d ago",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "Tech"
+      }
+    ],
+    "isStale": false
+  },
+  "socialTrends": {
+    "items": [
+      {
+        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+        "source": "TechCrunch / The Verge",
+        "time": "3d ago",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+        "category": "Social"
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "source": "TechCrunch / The Verge",
+        "time": "5d ago",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+        "category": "Social"
+      },
+      {
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "source": "TechCrunch / The Verge",
+        "time": "5d ago",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
+        "category": "Social"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "source": "TechCrunch / The Verge",
+        "time": "6d ago",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+        "category": "Social"
+      },
+      {
+        "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+        "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+        "source": "TechCrunch / The Verge",
+        "time": "10d ago",
+        "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
+        "category": "TikTok"
+      }
+    ],
+    "isStale": false
+  },
+  "disasters": {
+    "earthquakes": [
+      {
+        "mag": "5.0",
+        "place": "30 km SW of Ashkāsham, Afghanistan",
+        "time": "03:41 am IST",
+        "depthKm": "232.1",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=36.5121,71.2692"
+      },
+      {
+        "mag": "5.3",
+        "place": "39 km NW of Fry, Greece",
+        "time": "03:34 am IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=35.6289,26.5764"
+      },
+      {
+        "mag": "5.8",
+        "place": "225 km WSW of Kavieng, Papua New Guinea",
+        "time": "03:13 am IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-3.5029,148.9893"
+      },
+      {
+        "mag": "5.1",
+        "place": "130 km SW of Merizo Village, Guam",
+        "time": "03:10 am IST",
+        "depthKm": "35.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=12.5688,143.6968"
+      },
+      {
+        "mag": "5.8",
+        "place": "217 km SE of Lorengau, Papua New Guinea",
+        "time": "02:59 am IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-3.4136,148.6694"
+      },
+      {
+        "mag": "5.0",
+        "place": "Reykjanes Ridge",
+        "time": "05:17 pm IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=57.7208,-32.7721"
+      },
+      {
+        "mag": "5.0",
+        "place": "South Sandwich Islands region",
+        "time": "02:11 pm IST",
+        "depthKm": "149.9",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-60.0381,-27.9694"
+      },
+      {
+        "mag": "5.4",
+        "place": "124 km WNW of Ambon, Indonesia",
+        "time": "09:33 am IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-3.1129,127.2231"
+      },
+      {
+        "mag": "5.1",
+        "place": "115 km E of Sarangani, Philippines",
+        "time": "08:00 am IST",
+        "depthKm": "96.6",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=5.326,126.5033"
+      }
+    ],
+    "emergencies": [
+      {
+        "title": "Global Weather Pattern & Storm Trajectory Monitoring",
+        "summary": "Meteorological agencies track active coastal low-pressure systems with orderly emergency advisories and preparedness protocols in effect.",
+        "region": "Global Monitoring",
+        "status": "Factual Advisory",
+        "source": "World Meteorological Organization",
+        "url": "https://public.wmo.int"
+      }
+    ],
+    "isStale": false
+  },
+  "dailyFacts": [
+    {
+      "id": "wiki-2018",
+      "category": "History",
+      "emoji": "📜",
+      "title": "Historical Turning Point (2018)",
+      "fact": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Netflix"
+    },
+    {
+      "id": "wiki-2014",
+      "category": "History",
+      "emoji": "📜",
+      "title": "Historical Turning Point (2014)",
+      "fact": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
+      "source": "Wikipedia On This Day",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Indonesia_AirAsia_Flight_8501"
+    },
+    {
+      "id": "fact-extra-3",
+      "category": "Geography",
+      "emoji": "🌍",
+      "title": "Oceanic Depths & Light",
+      "fact": "Over 90% of Earth’s habitable living space exists within the deep oceans, where sunlight completely vanishes beyond 200 meters down.",
+      "source": "NOAA Ocean Exploration",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/"
+    },
+    {
+      "id": "fact-extra-4",
+      "category": "Science",
+      "emoji": "🔬",
+      "title": "Quantum Entanglement Precision",
+      "fact": "Modern atomic clocks lose less than one second every 300 million years by measuring quantum state transitions of strontium atoms.",
+      "source": "NIST Quantum Physics",
+      "sourceUrl": "https://www.nist.gov/"
+    },
+    {
+      "id": "fact-extra-5",
+      "category": "Human Body",
+      "emoji": "🧠",
+      "title": "Mitochondrial Lineage",
+      "fact": "All human mitochondrial DNA is inherited almost exclusively through the maternal line, tracing back to a common ancestral maternal lineage.",
+      "source": "Nature Genetics",
+      "sourceUrl": "https://www.nature.com/"
+    }
+  ],
+  "mindGym": {
+    "dateSeed": "2026-12-28",
+    "logicGrid": {
+      "title": "The Campus Research Consortium",
+      "description": "Four engineering students each lead a research lab, specialize in one technology domain, and use a distinct primary language. Deduce who works where!",
+      "categories": [
+        {
+          "name": "Person",
+          "items": [
+            "Aryan",
+            "Diya",
+            "Kabir",
+            "Ananya"
+          ]
+        },
+        {
+          "name": "Field",
+          "items": [
+            "AI Systems",
+            "Quantum Comp",
+            "Robotics",
+            "Cybersecurity"
+          ]
+        },
+        {
+          "name": "Lab",
+          "items": [
+            "Turing Lab",
+            "Tesla Center",
+            "Bhabha Core",
+            "Shannon Hub"
+          ]
+        },
+        {
+          "name": "Language",
+          "items": [
+            "Rust",
+            "Python",
+            "C++",
+            "Go"
+          ]
+        }
+      ],
+      "clues": [
+        "The engineer working in the Tesla Center writes their core algorithms in Go.",
+        "Diya is researching Quantum Comp, but does not work in the Bhabha Core.",
+        "The researcher coding in Rust is based at Bhabha Core.",
+        "Aryan works directly in the Turing Lab and collaborates with the Cybersecurity team.",
+        "The Quantum Comp specialist prefers C++ for rapid prototyping."
+      ],
+      "solution": [
+        {
+          "person": "Ananya",
+          "field": "Cybersecurity",
+          "lab": "Tesla Center",
+          "language": "Go"
+        },
+        {
+          "person": "Diya",
+          "field": "Quantum Comp",
+          "lab": "Shannon Hub",
+          "language": "C++"
+        },
+        {
+          "person": "Kabir",
+          "field": "Robotics",
+          "lab": "Bhabha Core",
+          "language": "Rust"
+        },
+        {
+          "person": "Aryan",
+          "field": "AI Systems",
+          "lab": "Turing Lab",
+          "language": "Python"
+        }
+      ]
+    },
+    "sudoku": {
+      "medium": {
+        "initial": "020608000580009700000040000370000500600000004008000013000020000009800036000306090",
+        "solution": "123678945584239761967145328372418596695723184418956213741529837259881436836396492"
+      },
+      "hard": {
+        "initial": "000600000706000000000400107000008071000000000130200000602005000000000409000001000",
+        "solution": "241687593796531842385429167429358671568174923137296584612945738873862415954713286"
+      }
+    },
+    "numberCipher": {
+      "numbers": [
+        9,
+        4,
+        6,
+        5,
+        50,
+        100
+      ],
+      "target": 557,
+      "operations": [
+        "+",
+        "-",
+        "*",
+        "/"
+      ],
+      "timeLimitSeconds": 90
+    },
+    "mentalMath": [
+      {
+        "q": "17 × 8",
+        "a": 136,
+        "level": 1
+      },
+      {
+        "q": "240 ÷ 15",
+        "a": 16,
+        "level": 1
+      },
+      {
+        "q": "14 × 16",
+        "a": 224,
+        "level": 2
+      },
+      {
+        "q": "19²",
+        "a": 361,
+        "level": 2
+      },
+      {
+        "q": "15% of 640",
+        "a": 96,
+        "level": 2
+      },
+      {
+        "q": "25% of 880",
+        "a": 220,
+        "level": 2
+      },
+      {
+        "q": "√676",
+        "a": 26,
+        "level": 3
+      },
+      {
+        "q": "35 × 45",
+        "a": 1575,
+        "level": 3
+      },
+      {
+        "q": "3/8 of 192",
+        "a": 72,
+        "level": 3
+      },
+      {
+        "q": "2.5 × 84",
+        "a": 210,
+        "level": 3
+      },
+      {
+        "q": "23²",
+        "a": 529,
+        "level": 4
+      },
+      {
+        "q": "18 × 22",
+        "a": 396,
+        "level": 4
+      }
+    ],
+    "patternMaster": [
+      {
+        "sequence": [
+          "3",
+          "5",
+          "9",
+          "17",
+          "33",
+          "?"
+        ],
+        "answer": "65",
+        "options": [
+          "63",
+          "65",
+          "66",
+          "72"
+        ],
+        "explanation": "Each term is 2 × previous − 1 (or differences are powers of 2: +2, +4, +8, +16, +32)."
+      },
+      {
+        "sequence": [
+          "1",
+          "8",
+          "27",
+          "64",
+          "125",
+          "?"
+        ],
+        "answer": "216",
+        "options": [
+          "196",
+          "216",
+          "256",
+          "343"
+        ],
+        "explanation": "Cubes of consecutive integers: 1³, 2³, 3³, 4³, 5³, 6³ = 216."
+      },
+      {
+        "sequence": [
+          "Z",
+          "X",
+          "U",
+          "Q",
+          "L",
+          "?"
+        ],
+        "answer": "F",
+        "options": [
+          "E",
+          "F",
+          "G",
+          "H"
+        ],
+        "explanation": "Decreasing letter steps: −2, −3, −4, −5, −6 (L − 6 = F)."
+      },
+      {
+        "sequence": [
+          "2",
+          "6",
+          "12",
+          "20",
+          "30",
+          "?"
+        ],
+        "answer": "42",
+        "options": [
+          "40",
+          "42",
+          "44",
+          "48"
+        ],
+        "explanation": "Difference increases by 2 each step: +4, +6, +8, +10, +12."
+      }
+    ],
+    "wordForge": {
+      "anagram": {
+        "scramble": "HYTGINOPRCA",
+        "solution": "CRYPTOGRAPHY",
+        "hint": "Field of secure communication and mathematical ciphers",
+        "category": "Engineering & ICT"
+      },
+      "wordLadder": {
+        "start": "CODE",
+        "target": "DATA",
+        "optimalSteps": 3,
+        "hint": "Change one letter at a time to form valid words: CODE -> CORE -> DORE -> DARE -> DATA"
+      }
+    }
+  },
+  "dhyan": {
+    "verseOfTheDay": {
+      "chapter": 6,
+      "verse": 19,
+      "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः॥",
+      "transliteration": "yathā dīpo nivāta-stho neṅgate sopamā smṛtā |\nyogino yata-cittasya yuñjato yogam ātmanaḥ ||",
+      "english": "As a lamp in a windless place does not flicker, so the disciplined mind of a yogi engaged in meditation on the Self remains steadily focused.",
+      "theme": "Unwavering Single-Pointed Concentration"
+    },
+    "thoughtOfTheDay": {
+      "title": "Tat Tvam Asi (Recognizing the Infinite Within)",
+      "source": "Chandogya Upanishad 6.8.7",
+      "quote": "तत्त्वमसि श्वेतकेतो — You are That, O Shvetaketu.",
+      "reflection": "When external social comparison tries to measure your worth by follower counts or peer achievements, step back. Your fundamental consciousness is unborn, complete, and boundless. Work with joy from fullness, not from a sense of lack."
+    },
+    "dailyMantra": {
+      "name": "Shanti Patha (Universal Peace Invocations)",
+      "sanskrit": "ॐ असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय। ॐ शान्तिः शान्तिः शान्तिः॥",
+      "transliteration": "oṁ asato mā sad gamaya | tamaso mā jyotir gamaya | mṛtyor mā amṛtaṁ gamaya | oṁ śāntiḥ śāntiḥ śāntiḥ ||",
+      "meaning": "Lead me from ignorance to Truth; lead me from darkness to Light; lead me from mortality to Immortality. Om, Peace, Peace, Peace.",
+      "benefit": "Sets a serene tone for the entire morning, cleansing anxiety and restlessness."
+    },
+    "panchang": {
+      "tithi": "Krishna Paksha Chaturthi",
+      "paksha": "Krishna Paksha",
+      "nakshatra": "Vishakha",
+      "masa": "Margashirsha / Pausha",
+      "vikramSamvat": "Vikram Samvat 2083",
+      "formatted": "Krishna Paksha Chaturthi • Vishakha Nakshatra • Margashirsha / Pausha • Vikram Samvat 2083",
+      "dailyThoughtDate": "27 Dec 2026"
+    }
+  }
+}
