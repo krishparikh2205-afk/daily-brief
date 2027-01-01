@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T23:50:39.626Z",
-    "lastUpdatedIST": "Friday, 1 Jan 2027, 05:20 am IST",
-    "istDateStr": "2027-01-01",
-    "targetMidnightIST": "2027-01-01T18:30:00.000Z",
+    "lastUpdated": "2027-01-01T23:59:29.509Z",
+    "lastUpdatedIST": "Saturday, 2 Jan 2027, 05:29 am IST",
+    "istDateStr": "2027-01-02",
+    "targetMidnightIST": "2027-01-02T18:30:00.000Z",
     "title": "Daily Brief",
     "tagline": "Your 10-minute morning lens on the world, sports, tech, mind, and spirit."
   },
@@ -11,146 +11,146 @@
     "regions": {
       "india": [
         {
-          "title": "Odisha’s coal town on shaky ground",
-          "summary": "The sinkhole that opened up in Ghantapada on December 12, damaging property and unsettling dozens of families, has exposed the long-standing threat posed by abandoned underground coal mines beneath Talcher.",
-          "source": "The Hindu",
-          "time": "4m ago",
-          "url": "https://www.thehindu.com/news/national/odisha/odishas-coal-town-on-shaky-ground/article71873628.ece",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/cm0itc/article71873643.ece/alternates/LANDSCAPE_1200/90092_30_12_2026_10_40_7_1_SINKHOLE_AT_TALCHER_01.JPG",
-          "category": "india"
-        },
-        {
-          "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
-          "summary": "The consulate said search-and-rescue operations were underway and it was in contact with the authorities concerned and the ship management company to provide all possible assistance",
-          "source": "The Hindu",
-          "time": "5m ago",
-          "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/nxmhti/article71878602.ece/alternates/LANDSCAPE_1200/2026-10-06T130445Z_1863441662_RC2JXNAIVS32_RTRMADP_3_IRAN-CRISIS-HORMUZ.JPG",
-          "category": "india"
-        },
-        {
-          "title": "Oocyte racket: lookout circular issued against Kalvakuntla Shailima",
-          "summary": "Ms. Shailima had approached the Telangana High Court seeking protection from coercive action and challenging multiple FIRs registered in connection with the alleged racket",
+          "title": "Karnataka gets new Chief Justice",
+          "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
           "source": "The Hindu",
           "time": "1h ago",
-          "url": "https://www.thehindu.com/news/national/telangana/oocyte-racket-lookout-circular-issued-against-kalvakuntla-shailima/article71877607.ece",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
           "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "category": "india"
+        },
+        {
+          "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+          "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
+          "source": "The Hindu",
+          "time": "2h ago",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/p15kun/article71881428.ece/alternates/LANDSCAPE_1200/80-Avalanche-hit%20Gurez%20village-01-01-2027.JPG",
+          "category": "india"
+        },
+        {
+          "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+          "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
+          "source": "The Hindu",
+          "time": "2h ago",
+          "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/pex8t2/article71881527.ece/alternates/LANDSCAPE_1200/MEDICINE_BOXES_AND_DRUG_WAREHOUSE_04.jpg",
           "category": "india"
         }
       ],
       "usa": [
         {
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
           "source": "BBC News US",
-          "time": "2h ago",
+          "time": "13h ago",
           "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
           "category": "usa"
         },
         {
           "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
           "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
           "source": "BBC News US",
-          "time": "2h ago",
+          "time": "1d ago",
           "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
           "category": "usa"
         },
         {
-          "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-          "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
+          "title": "Truck explosion in New York City injures eight people",
+          "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
           "source": "BBC News US",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
+          "time": "3h ago",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
           "category": "usa"
         }
       ],
       "uk": [
         {
-          "title": "Child killer Mary Bell has died",
-          "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
           "source": "BBC News UK",
-          "time": "1h ago",
-          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg",
+          "time": "4h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
           "category": "uk"
         },
         {
-          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-          "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
           "source": "BBC News UK",
-          "time": "11h ago",
-          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+          "time": "13h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
           "category": "uk"
         },
         {
-          "title": "Murder arrest as Battersea stab victim named",
-          "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
           "source": "BBC News UK",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg",
+          "time": "16m ago",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
           "category": "uk"
         }
       ],
       "europe": [
         {
-          "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
-          "summary": "Drinking alcohol is part of everyday life in the Czech Republic.  But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales.",
+          "title": "Murder of 9-year-old Roma girl shocks Hungary",
+          "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists.  Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
           "source": "DW Europe",
-          "time": "14h ago",
-          "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-eu-2092-rdf",
-          "imageUrl": "https://static.dw.com/image/80322566_6.jpg",
+          "time": "3h ago",
+          "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/80331679_6.jpg",
           "category": "europe"
         },
         {
-          "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-          "summary": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism.  How have the neighbors fared over the past two decades, and what has EU membership brought?",
+          "title": "Europe's crucial elections: What to expect in 2027",
+          "summary": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
           "source": "DW Europe",
-          "time": "1d ago",
-          "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-eu-2092-rdf",
-          "imageUrl": null,
+          "time": "7h ago",
+          "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/79757080_6.jpg",
           "category": "europe"
         },
         {
-          "title": "After sweeping victories, Serbia's Student List must now get to work",
-          "summary": "Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.",
+          "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+          "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
           "source": "DW Europe",
-          "time": "2d ago",
-          "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-eu-2092-rdf",
-          "imageUrl": "https://static.dw.com/image/80317401_6.jpg",
+          "time": "17h ago",
+          "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-eu-2092-rdf",
+          "imageUrl": "https://static.dw.com/image/69449797_6.jpg",
           "category": "europe"
         }
       ],
       "middleEast": [
         {
-          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-          "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
           "source": "Al Jazeera",
-          "time": "1h ago",
-          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440",
+          "time": "16m ago",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798846951.jpg?resize=1920%2C1080&quality=80",
           "category": "middleEast"
         },
         {
-          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-          "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
           "source": "Al Jazeera",
-          "time": "2h ago",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80",
+          "time": "22m ago",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b38240ed38b5-1798841358.jpg?resize=1920%2C1440",
           "category": "middleEast"
         },
         {
-          "title": "Lula excludes former environment minister from new cabinet",
-          "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+          "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+          "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
           "source": "Al Jazeera",
-          "time": "2h ago",
-          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=1920%2C1440",
+          "time": "26m ago",
+          "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/Dani-Dilu19-1-1798839853.jpeg?resize=1920%2C1440",
           "category": "middleEast"
         }
       ],
@@ -167,88 +167,88 @@
       ],
       "chinaAsiaPacific": [
         {
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "source": "BBC News Asia",
+          "time": "6h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+          "category": "asia"
+        },
+        {
+          "title": "Kashmir avalanches kill at least 72 people",
+          "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
           "source": "BBC News Asia",
           "time": "5h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
           "category": "asia"
         },
         {
-          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "title": "Why has the US banned Chinese cars?",
+          "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
           "source": "BBC News Asia",
-          "time": "21h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-          "category": "asia"
-        },
-        {
-          "title": "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues",
-          "summary": "This comes even as banks and digital payment providers report service disruptions.",
-          "source": "BBC News Asia",
-          "time": "22h ago",
-          "url": "https://www.bbc.co.uk/news/articles/ck8ddgprq20mo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b6a/live/65d7fbd0-04b2-11f2-a93c-af67cc99c650.jpg",
+          "time": "1d ago",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
           "category": "asia"
         }
       ],
       "africa": [
         {
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+          "source": "BBC News Africa",
+          "time": "23h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
+          "category": "africa"
+        },
+        {
+          "title": "Mamelodi Sundowns striker Sales, 24, dies after suffering head injury in training",
+          "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+          "source": "BBC News Africa",
+          "time": "4h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+          "category": "africa"
+        },
+        {
           "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
           "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
           "source": "BBC News Africa",
-          "time": "12h ago",
+          "time": "1d ago",
           "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-          "category": "africa"
-        },
-        {
-          "title": "Former Liberia vice-president ordered back to prison over drug charges",
-          "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-          "source": "BBC News Africa",
-          "time": "17h ago",
-          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
-          "category": "africa"
-        },
-        {
-          "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-          "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-          "source": "BBC News Africa",
-          "time": "13h ago",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
           "category": "africa"
         }
       ],
       "latinAmerica": [
         {
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
           "source": "BBC Latin America",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+          "time": "6h ago",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+          "category": "latinAmerica"
+        },
+        {
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "source": "BBC Latin America",
+          "time": "5h ago",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
           "category": "latinAmerica"
         },
         {
           "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
           "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
           "source": "BBC Latin America",
-          "time": "2h ago",
+          "time": "1d ago",
           "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-          "category": "latinAmerica"
-        },
-        {
-          "title": "'The toughest year for Cubans' - BBC reports from Havana",
-          "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-          "source": "BBC Latin America",
-          "time": "2h ago",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
           "category": "latinAmerica"
         }
       ]
@@ -293,108 +293,108 @@
     "categories": {
       "cricket": [
         {
-          "title": "Pakistan add Alex Ross to coaching staff",
-          "summary": "Australian set to join as fielding coach in a consultant capacity",
+          "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+          "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
           "source": "ESPNcricinfo",
-          "time": "6h ago",
-          "url": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS",
-          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/394700/394783.jpg",
+          "time": "5h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/412800/412865.jpg",
           "category": "Cricket"
         },
         {
-          "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
-          "summary": "The sixth and final place will be decided at the Olympic qualifiers in 2028",
+          "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
+          "summary": "\"If somebody gets attacked with the short ball, a perception starts to build, but that's not always the truth and in Shreyas' case it's not\"",
           "source": "ESPNcricinfo",
-          "time": "9h ago",
-          "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
-          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/368600/368636.jpg",
+          "time": "7h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/424900/424938.jpg",
           "category": "Cricket"
         },
         {
-          "title": "England set to pick Liam Patterson-White for Cape Town decider",
-          "summary": "Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery",
+          "title": "Atkinson ready to shoulder load as England approach series summit",
+          "summary": "Tourists hoping to shake off Centurion batting malfunction in the shadow of Table Mountain",
           "source": "ESPNcricinfo",
-          "time": "9h ago",
-          "url": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
-          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/426400/426426.jpg",
+          "time": "7h ago",
+          "url": "https://www.cricinfo.com/ci/content/story/1570035.html?ex_cid=OTC-RSS",
+          "imageUrl": "http://p.imgci.com/db/PICTURES/CMS/427300/427322.jpg",
           "category": "Cricket"
         }
       ],
       "football": [
         {
-          "title": "The men's footballers who could be on the move in January",
-          "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+          "title": "Leeds beat struggling Everton to jump into top four",
+          "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
           "source": "BBC Sport",
-          "time": "4h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
           "category": "Football"
         },
         {
-          "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-          "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+          "title": "The surprise contenders in Europe's top leagues",
+          "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
           "source": "BBC Sport",
-          "time": "7h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
+          "time": "14h ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
           "category": "Football"
         },
         {
-          "title": "Black football pioneer Stacey dies aged 82",
-          "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+          "title": "Everton have been in more difficult positions before - Moyes",
+          "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
           "source": "BBC Sport",
-          "time": "4h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
           "category": "Football"
         }
       ],
       "tennis": [
         {
-          "title": "Musetti beats Djokovic for £5.7m Six Kings win",
-          "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
+          "title": "Is this really a 'weak ATP era'?",
+          "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
           "source": "BBC Sport",
-          "time": "1d ago",
-          "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5868/live/4f487370-04fa-11f2-b979-8da7a3a83feb.jpg",
+          "time": "14h ago",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/637f/live/4cb7bdf0-05e0-11f2-8a05-a59d269f810f.jpg",
           "category": "Tennis"
         },
         {
-          "title": "The man who invented a sport and played tennis with Willy Wonka",
-          "summary": "Brad Parks came up with the idea for a new sport while on a family picnic 50 years ago.",
+          "title": "Meet the 14-year-old, trailblazing tennis player",
+          "summary": "BBC Sport NI meets teenager Aryia Pringle-Quinn, who made history at the Irish Indoor Tennis Championships on New Year's Eve.",
           "source": "BBC Sport",
-          "time": "177d ago",
-          "url": "https://www.bbc.co.uk/sport/tennis/articles/c1e2nlj58zxo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df61/live/16f9d200-7933-11f1-8d20-776ad947bebb.jpg",
+          "time": "4h ago",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a5e/live/43ef8cd0-0611-11f2-9442-7bcd45367936.jpg",
           "category": "Tennis"
         }
       ],
       "general": [
         {
-          "title": "Everton to open talks with Espanyol striker Fernandez",
-          "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+          "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+          "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
           "source": "BBC Sport",
-          "time": "3h ago",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+          "time": "7m ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
           "category": "Sports"
         },
         {
-          "title": "Tribe could have lost some sight in right eye without Christmas operation",
-          "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+          "title": "My family received death threats - Calvert-Lewin",
+          "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
           "source": "BBC Sport",
-          "time": "17h ago",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
+          "time": "58m ago",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
           "category": "Sports"
         },
         {
-          "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-          "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+          "title": "Littler to face Humphries in huge semi-final clash",
+          "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
           "source": "BBC Sport",
-          "time": "14h ago",
-          "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fdd/live/799d2630-feaf-11f1-83aa-1be806eb3ef7.png",
+          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
           "category": "Sports"
         }
       ]
@@ -421,66 +421,66 @@
   "techScience": {
     "items": [
       {
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder?  It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+        "source": "Tech & Science",
+        "time": "2h ago",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
+        "source": "Tech & Science",
+        "time": "5h ago",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+        "source": "Tech & Science",
+        "time": "7h ago",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+        "summary": "Bela Lugosi as the titular vampire in the 1931 film Dracula.  | Image: Getty Images The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain.",
+        "source": "Tech & Science",
+        "time": "9h ago",
+        "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "Meet the new tech laws of 2027",
+        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+        "source": "Tech & Science",
+        "time": "10h ago",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
+        "title": "What to expect at CES 2027",
+        "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas.  We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
+        "source": "Tech & Science",
+        "time": "10h ago",
+        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "category": "AI"
+      },
+      {
         "title": "What made California storms bad enough to postpone the Rose Parade",
         "summary": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026.  | Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day.",
         "source": "Tech & Science",
-        "time": "4h ago",
+        "time": "1d ago",
         "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
         "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
-      },
-      {
-        "title": "2026: a year in art on The Verge",
-        "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day.",
-        "source": "Tech & Science",
-        "time": "10h ago",
-        "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
-      },
-      {
-        "title": "2026’s biggest power play",
-        "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
-        "source": "Tech & Science",
-        "time": "11h ago",
-        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
-      },
-      {
-        "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-        "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4. 0-liter V8.",
-        "source": "Tech & Science",
-        "time": "11h ago",
-        "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "Tech"
-      },
-      {
-        "title": "The EPA won’t pull the plug on its online archive just yet",
-        "summary": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb.  18, 2025.",
-        "source": "Tech & Science",
-        "time": "1d ago",
-        "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "Tech"
-      },
-      {
-        "title": "Trump signs ban on prediction market gambling involving war and death",
-        "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.",
-        "source": "Tech & Science",
-        "time": "1d ago",
-        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "category": "AI"
-      },
-      {
-        "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-        "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US.",
-        "source": "Tech & Science",
-        "time": "1d ago",
-        "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-        "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "category": "AI"
       }
     ],
@@ -489,10 +489,19 @@
   "socialTrends": {
     "items": [
       {
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "summary": "Quitting social media is easier said than done.  But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "source": "TechCrunch / The Verge",
+        "time": "5h ago",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+        "category": "Social"
+      },
+      {
         "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
         "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
         "source": "TechCrunch / The Verge",
-        "time": "7d ago",
+        "time": "8d ago",
         "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
         "category": "Social"
@@ -501,7 +510,7 @@
         "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
         "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
         "source": "TechCrunch / The Verge",
-        "time": "9d ago",
+        "time": "10d ago",
         "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
         "category": "Social"
@@ -510,7 +519,7 @@
         "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
         "source": "TechCrunch / The Verge",
-        "time": "9d ago",
+        "time": "10d ago",
         "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
         "category": "Social"
@@ -519,19 +528,10 @@
         "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
         "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
         "source": "TechCrunch / The Verge",
-        "time": "10d ago",
+        "time": "11d ago",
         "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
         "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
         "category": "Social"
-      },
-      {
-        "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-        "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-        "source": "TechCrunch / The Verge",
-        "time": "14d ago",
-        "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-        "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
-        "category": "TikTok"
       }
     ],
     "isStale": false
@@ -539,20 +539,36 @@
   "disasters": {
     "earthquakes": [
       {
-        "mag": "5.1",
-        "place": "248 km ESE of Biak, Indonesia",
-        "time": "05:07 pm IST",
-        "depthKm": "25.6",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-2.1748,138.0829"
+        "mag": "5.4",
+        "place": "80 km WNW of Kirakira, Solomon Islands",
+        "time": "04:13 am IST",
+        "depthKm": "48.9",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-10.2383,161.2215"
       },
       {
-        "mag": "6.0",
-        "place": "144 km S of Boyolangu, Indonesia",
-        "time": "07:47 am IST",
-        "depthKm": "67.0",
-        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-9.4194,111.8264"
+        "mag": "5.2",
+        "place": "117 km SSE of Pangai, Tonga",
+        "time": "02:05 am IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-20.7776,-173.8909"
+      },
+      {
+        "mag": "5.0",
+        "place": "southeast of the Loyalty Islands",
+        "time": "12:24 pm IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-22.9587,172.7618"
+      },
+      {
+        "mag": "5.1",
+        "place": "Macquarie Island region",
+        "time": "12:14 pm IST",
+        "depthKm": "10.0",
+        "usgsUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=-57.3748,157.412"
       }
     ],
     "emergencies": [
@@ -569,22 +585,22 @@
   },
   "dailyFacts": [
     {
-      "id": "wiki-2019",
+      "id": "wiki-2022",
       "category": "History",
       "emoji": "📜",
-      "title": "Historical Turning Point (2019)",
-      "fact": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "title": "Historical Turning Point (2022)",
+      "fact": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/NASA"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
     },
     {
-      "id": "wiki-2017",
+      "id": "wiki-2016",
       "category": "History",
       "emoji": "📜",
-      "title": "Historical Turning Point (2017)",
-      "fact": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
+      "title": "Historical Turning Point (2016)",
+      "fact": "Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along with 46 other people.",
       "source": "Wikipedia On This Day",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nimr_al-Nimr"
     },
     {
       "id": "fact-extra-3",
@@ -615,7 +631,7 @@
     }
   ],
   "mindGym": {
-    "dateSeed": "2027-01-01",
+    "dateSeed": "2027-01-02",
     "logicGrid": {
       "title": "The Campus Research Consortium",
       "description": "Four engineering students each lead a research lab, specialize in one technology domain, and use a distinct primary language. Deduce who works where!",
@@ -658,35 +674,35 @@
         }
       ],
       "clues": [
-        "The engineer working in the Bhabha Core writes their core algorithms in Go.",
-        "Diya is researching Robotics, but does not work in the Shannon Hub.",
-        "The researcher coding in C++ is based at Shannon Hub.",
-        "Ananya works directly in the Turing Lab and collaborates with the Cybersecurity team.",
+        "The engineer working in the Shannon Hub writes their core algorithms in Go.",
+        "Ananya is researching Robotics, but does not work in the Turing Lab.",
+        "The researcher coding in C++ is based at Turing Lab.",
+        "Aryan works directly in the Bhabha Core and collaborates with the Cybersecurity team.",
         "The Robotics specialist prefers Rust for rapid prototyping."
       ],
       "solution": [
         {
-          "person": "Kabir",
+          "person": "Diya",
           "field": "Cybersecurity",
-          "lab": "Bhabha Core",
+          "lab": "Shannon Hub",
           "language": "Go"
         },
         {
-          "person": "Diya",
+          "person": "Ananya",
           "field": "Robotics",
           "lab": "Tesla Center",
           "language": "Rust"
         },
         {
-          "person": "Aryan",
-          "field": "AI Systems",
-          "lab": "Shannon Hub",
+          "person": "Kabir",
+          "field": "Quantum Comp",
+          "lab": "Turing Lab",
           "language": "C++"
         },
         {
-          "person": "Ananya",
-          "field": "Quantum Comp",
-          "lab": "Turing Lab",
+          "person": "Aryan",
+          "field": "AI Systems",
+          "lab": "Bhabha Core",
           "language": "Python"
         }
       ]
@@ -703,14 +719,14 @@
     },
     "numberCipher": {
       "numbers": [
+        5,
+        2,
+        8,
         4,
-        3,
-        10,
-        7,
-        25,
-        100
+        75,
+        50
       ],
-      "target": 465,
+      "target": 341,
       "operations": [
         "+",
         "-",
@@ -784,24 +800,6 @@
     "patternMaster": [
       {
         "sequence": [
-          "1",
-          "8",
-          "27",
-          "64",
-          "125",
-          "?"
-        ],
-        "answer": "216",
-        "options": [
-          "196",
-          "216",
-          "256",
-          "343"
-        ],
-        "explanation": "Cubes of consecutive integers: 1³, 2³, 3³, 4³, 5³, 6³ = 216."
-      },
-      {
-        "sequence": [
           "3",
           "5",
           "9",
@@ -838,6 +836,24 @@
       },
       {
         "sequence": [
+          "1",
+          "8",
+          "27",
+          "64",
+          "125",
+          "?"
+        ],
+        "answer": "216",
+        "options": [
+          "196",
+          "216",
+          "256",
+          "343"
+        ],
+        "explanation": "Cubes of consecutive integers: 1³, 2³, 3³, 4³, 5³, 6³ = 216."
+      },
+      {
+        "sequence": [
           "2",
           "6",
           "12",
@@ -857,9 +873,9 @@
     ],
     "wordForge": {
       "anagram": {
-        "scramble": "DWBNHTIDA",
-        "solution": "BANDWIDTH",
-        "hint": "Maximum rate of data transfer across a given path",
+        "scramble": "GMLORTAIH",
+        "solution": "ALGORITHM",
+        "hint": "Step-by-step sequence of instructions to solve a problem",
         "category": "Engineering & ICT"
       },
       "wordLadder": {
@@ -872,34 +888,34 @@
   },
   "dhyan": {
     "verseOfTheDay": {
-      "chapter": 18,
-      "verse": 78,
-      "sanskrit": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥",
-      "transliteration": "yatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanur-dharaḥ |\ntatra śrīr vijayo bhūtir dhruvā nītir matir mama ||",
-      "english": "Wherever there is Krishna, the master of all mystics, and wherever there is Arjuna, the supreme archer, there will also certainly be opulence, victory, extraordinary power, and morality.",
-      "theme": "Harmony of Spiritual Clarity & Action in the World"
+      "chapter": 2,
+      "verse": 47,
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+      "transliteration": "karmaṇy-evādhikāras te mā phaleṣu kadācana |\nmā karma-phala-hetur bhūr mā te saṅgo 'stvakarmaṇi ||",
+      "english": "You have a right to perform your prescribed duty, but you are not entitled to the fruits of actions. Never consider yourself to be the cause of the results of your activities, nor be attached to inaction.",
+      "theme": "Focus on the Process, Release Anxiety of Outcome"
     },
     "thoughtOfTheDay": {
-      "title": "Aham Brahmasmi (The Radiance of Inner Strength)",
-      "source": "Brihadaranyaka Upanishad 1.4.10",
-      "quote": "अहं ब्रह्मास्मि — I am the Divine Reality.",
-      "reflection": "You carry within you the creative potential of the entire cosmos. Do not diminish yourself into a passive consumer of algorithmic feeds. Be a creator, a problem solver, and an instrument of clarity."
+      "title": "Chitta Vritti Nirodha (Calming the Mental Whirlpools)",
+      "source": "Patanjali Yoga Sutras 1.2",
+      "quote": "योगश्चित्तवृत्तिनिरोधः — Yoga is the stilling of the fluctuations of consciousness.",
+      "reflection": "Your smartphone feeds your mind micro-waves of reactive outrage and novelty. Today, remember that focus is not the absence of thought, but the conscious choice of which single thought receives your energy. Practice single-tasking for the next 4 hours."
     },
     "dailyMantra": {
-      "name": "Maha Mrityunjaya Mantra",
-      "sanskrit": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृremote त्योर्मुक्षीय मामृतात्॥",
-      "transliteration": "oṁ tryambakaṁ yajāmahe sugandhiṁ puṣṭi-vardhanam | urvārukam iva bandhanān mṛtyor mukṣīya māmṛtāt ||",
-      "meaning": "We revere the Three-Eyed Lord Shiva, the fragrant nourisher of all beings. As a ripe melon effortlessly detaches from its vine, may we be freed from fear, limitation, and mortality into immortality.",
-      "benefit": "Instills deep fearlessness, resilience against life's storms, and emotional grounding."
+      "name": "Shanti Patha (Universal Peace Invocations)",
+      "sanskrit": "ॐ असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय। ॐ शान्तिः शान्तिः शान्तिः॥",
+      "transliteration": "oṁ asato mā sad gamaya | tamaso mā jyotir gamaya | mṛtyor mā amṛtaṁ gamaya | oṁ śāntiḥ śāntiḥ śāntiḥ ||",
+      "meaning": "Lead me from ignorance to Truth; lead me from darkness to Light; lead me from mortality to Immortality. Om, Peace, Peace, Peace.",
+      "benefit": "Sets a serene tone for the entire morning, cleansing anxiety and restlessness."
     },
     "panchang": {
-      "tithi": "Krishna Paksha Ashtami",
+      "tithi": "Krishna Paksha Navami",
       "paksha": "Krishna Paksha",
-      "nakshatra": "Purva Ashadha",
-      "masa": "Margashirsha / Pausha",
-      "vikramSamvat": "Vikram Samvat 2083",
-      "formatted": "Krishna Paksha Ashtami • Purva Ashadha Nakshatra • Margashirsha / Pausha • Vikram Samvat 2083",
-      "dailyThoughtDate": "31 Dec 2026"
+      "nakshatra": "Uttara Ashadha",
+      "masa": "Pausha / Magha",
+      "vikramSamvat": "Vikram Samvat 2084",
+      "formatted": "Krishna Paksha Navami • Uttara Ashadha Nakshatra • Pausha / Magha • Vikram Samvat 2084",
+      "dailyThoughtDate": "1 Jan 2027"
     }
   }
 }
